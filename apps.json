@@ -137,9 +137,9 @@
       "added": "2026-11-09",
       "image": "images/sociedad-del-viento.png",
       "url": "https://sociedaddelviento.com/",
-      "sport": ["wingfoil"],
-      "platforms": ["web"],
-      "description": "Free wind forecast for nearly 900 wingfoil, kitesurf and windsurf spots in Spain, Portugal, France and Italy, checked every day against real weather stations, with the results published."
+      "sport": ["wingfoil", "kitefoil", "windfoil"],
+      "platforms": ["ios", "apple watch", "garmin", "web"],
+      "description": "Wind forecast for 973 wingfoil, kitefoil, kitesurf and windsurf spots in 8 countries (Europe and South America), checked every hour against real weather stations, with the results published as open data. Records sessions on iPhone, Apple Watch and Garmin with the wind measured nearby."
     },
     {
       "name": "MarinePath",
