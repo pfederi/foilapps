@@ -149,6 +149,22 @@
       "sport": ["wingfoil", "downwindfoil"],
       "platforms": ["ios", "apple watch"],
       "description": "Explore marine maps and record foil sessions on iPhone or Apple Watch. Follow a saved route, mark exit spots, and share your track. See channel markers and charted depths in U.S. waters."
+    },
+    {
+      "name": "Fetch Heavy Ocean Tracker",
+      "added": "2026-12-14",
+      "url": "https://apps.apple.com/app/id6769959533",
+      "sport": ["downwindfoil", "wingfoil"],
+      "platforms": ["ios", "apple watch"],
+      "description": "Follow waypoints on Apple Watch and share one reusable Live Beacon link so your pickup crew can see your position and speed during a run."
+    },
+    {
+      "name": "Windstation Live",
+      "added": "2026-12-14",
+      "url": "https://apps.apple.com/app/id6769957178",
+      "sport": ["wingfoil", "kitefoil"],
+      "platforms": ["ios", "apple watch"],
+      "description": "See measured wind speed, gusts and direction from your chosen supported station right on your Apple Watch face."
     }
   ]
 } 
